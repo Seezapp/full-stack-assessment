@@ -1,0 +1,16 @@
+:root {
+  --radius: 0.5rem;
+  --radius-dialog: 0.75rem;
+
+  --field-height: 1.75rem;
+  --field-border-light: 1px solid var(--grey100);
+  --field-focus-ring: 0 0 0 2px var(--blue500);
+  --field-placeholder-color: var(--black300);
+  --field-invalid-color: var(--red700);
+
+  --box-shadow: 1px 1px 2px 2px var(--grey100);
+  --box-shadow-dialog: 0px 0px 20px 10px var(--grey100);
+
+  --z-index-modal: 30;
+  --z-index-toast: 40;
+}

@@ -1,0 +1,6 @@
+[
+  { "name": "Harbourline Motors Leeds", "timeZone": "Europe/London" },
+  { "name": "Harbourline Motors Dublin", "timeZone": "Europe/Dublin" },
+  { "name": "Harbourline Motors Dubai", "timeZone": "Asia/Dubai" },
+  { "name": "Harbourline Motors Toronto", "timeZone": "America/Toronto" }
+]

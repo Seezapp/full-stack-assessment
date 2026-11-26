@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+:root {
+  /* Font Sizes */
+  --title1: 30px;
+  --title2: 24px;
+  --subtitle1: 20px;
+  --subtitle2: 16px;
+  --body1: 14px;
+  --body2: 12px;
+  --caption: 10px;
+  --overline: 8px;
+
+  /* Font Weights */
+  --regular: 400;
+  --medium: 500;
+  --semibold: 600;
+  --bold: 700;
+}
