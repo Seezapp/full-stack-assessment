@@ -2,9 +2,9 @@
 
 **Role:** Senior Full-Stack Engineer
 
-Thanks for taking the time. This repository is a small slice of the kind of work the role involves: changing an existing product inside an existing codebase, with its own standards and design system. It is not a greenfield puzzle.
+Thanks for taking the time. This repository is a small slice of the kind of work the role involves: changing an existing product inside an existing codebase, with its own standards and design system.
 
-This README is the brief. Please read it all, and also read [`STANDARDS.md`](STANDARDS.md) and [`DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md) before you start.
+This README is the brief. Please read it all before you start.
 
 ---
 
@@ -23,9 +23,9 @@ This README is the brief. Please read it all, and also read [`STANDARDS.md`](STA
 
 1. **Fork this repository** into your own GitHub account. The fork stays private. Any name works; we suggest something like `seez-assessment-<your-name>`.
 2. In your fork, create a branch from `main` (any name).
-3. Commit as you normally would, with **at least one commit per milestone** (`M1` to `M4`, and `M5` if you do it). Please don't squash; we read the history.
+3. Commit as you normally would, with **at least one commit per milestone** (`M1` to `M4`, and `M5` if you do it). Please avoid squashing.
 4. Open **one pull request inside your fork**, from your branch into your fork's `main`. GitHub pre-selects our original repository as the base, so change *base repository* to your fork before you create it. The description template asks for a few short notes. Treat it as you would a real PR for reviewers who weren't with you while you worked.
-5. Don't merge it. Add **[reviewer handle]** as a collaborator on your fork, then email the link to your pull request to **mazen@seez.co**.
+5. Don't merge it. Add **MazenZahreddine** as a collaborator on your fork, then email the link to your pull request to **mazen@seez.co**.
 
 ### What happens next
 
