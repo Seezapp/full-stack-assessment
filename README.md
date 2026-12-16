@@ -13,7 +13,7 @@ This README is the brief. Please read it all before you start.
 | | |
 |---|---|
 | **Time** | The assessment takes about **2.5 hours**. How you spend that time is up to you. In your pull request, say how long you took and whether you finished; if you didn't, say what's left and how you'd approach it. Unfinished work with clear notes is fine. |
-| **Deadline** | You have **up to 7 days** from receiving access to open your pull request. |
+| **Deadline** | You have **up to 7 days** from receiving the link to this repository to open your pull request. |
 | **Optional part** | Milestone 5 is optional. |
 | **AI tools** | Allowed. Use whatever you normally use. In the follow-up call we'll talk through your decisions, so make sure you can explain and defend everything you submit. |
 | **Questions** | Welcome at any time, about the product, the brief, the design, anything. Email **mazen@seez.co** and we'll reply within one working day. If you'd rather not wait, write down the assumption you made and carry on. |
@@ -21,11 +21,11 @@ This README is the brief. Please read it all before you start.
 
 ### How to submit
 
-1. **Fork this repository** into your own GitHub account. The fork stays private. Any name works; we suggest something like `seez-assessment-<your-name>`.
-2. In your fork, create a branch from `main` (any name).
+1. **Create your own repository from this template.** On this repository's GitHub page, click **Use this template** → **Create a new repository**. Put it under your own GitHub account and set its visibility to **Private**. Any name works; we suggest something like `seez-assessment-<your-name>`. Please don't fork: a fork of this repository would be public.
+2. In your repository, create a branch from `main` (any name).
 3. Commit as you normally would, with **at least one commit per milestone** (`M1` to `M4`, and `M5` if you do it). Please avoid squashing.
-4. Open **one pull request inside your fork**, from your branch into your fork's `main`. GitHub pre-selects our original repository as the base, so change *base repository* to your fork before you create it. The description template asks for a few short notes. Treat it as you would a real PR for reviewers who weren't with you while you worked.
-5. Don't merge it. Add **MazenZahreddine** as a collaborator on your fork, then email the link to your pull request to **mazen@seez.co**.
+4. Open **one pull request in your repository**, from your branch into `main`. The description template asks for a few short notes. Treat it as you would a real PR for reviewers who weren't with you while you worked.
+5. Don't merge it. Add **MazenZahreddine** as a collaborator on your repository, then email the link to your pull request to **mazen@seez.co**.
 
 ### What happens next
 
