@@ -16,7 +16,7 @@ This README is the brief. Please read it all before you start.
 | **Deadline** | You have **up to 7 days** from receiving the link to this repository to open your pull request. |
 | **Optional part** | Milestone 5 is optional. |
 | **AI tools** | Allowed. Use whatever you normally use. In the follow-up call we'll talk through your decisions, so make sure you can explain and defend everything you submit. |
-| **Questions** | Welcome at any time, about the product, the brief, the design, anything. Email **mazen@seez.co** and we'll reply within one working day. If you'd rather not wait, write down the assumption you made and carry on. |
+| **Questions** | Welcome at any time, about the product, the brief, the design, anything. Email **mazen[at]seez[dot]co** and we'll reply within one working day. If you'd rather not wait, write down the assumption you made and carry on. |
 | **What we value** | Your reasoning over the amount of code. A smaller submission with clear decisions beats a larger one. |
 
 ### How to submit
@@ -25,7 +25,7 @@ This README is the brief. Please read it all before you start.
 2. In your repository, create a branch from `main` (any name).
 3. Commit as you normally would, with **at least one commit per milestone** (`M1` to `M4`, and `M5` if you do it). Please avoid squashing.
 4. Open **one pull request in your repository**, from your branch into `main`. The description template asks for a few short notes. Treat it as you would a real PR for reviewers who weren't with you while you worked.
-5. Don't merge it. Add **MazenZahreddine** as a collaborator on your repository, then email the link to your pull request to **mazen@seez.co**.
+5. Don't merge it. Add **MazenZahreddine** as a collaborator on your repository, then email the link to your pull request to **mazen[at]seez[dot]co**.
 
 ### What happens next
 
